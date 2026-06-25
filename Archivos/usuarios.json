@@ -1,0 +1,56 @@
+[
+  {
+    "nombre": "Carlos",
+    "cedula": "1755680608",
+    "correo": "carlos.@gmail.com",
+    "usuario": "Carlos",
+    "contrasena": "1234",
+    "perfil": "MedicoG",
+    "estado": true
+  },
+  {
+    "nombre": "Jair",
+    "cedula": "1713527883",
+    "correo": "jair@gmail.com",
+    "usuario": "Jair",
+    "contrasena": "5678",
+    "perfil": "Cirujano",
+    "estado": true
+  },
+  {
+    "nombre": "Pamla",
+    "cedula": "175333567",
+    "correo": "Pameela@gmail.com",
+    "usuario": "Pamela",
+    "contrasena": "9123",
+    "perfil": "Paciente",
+    "estado": true
+  },
+  {
+    "nombre": "Estefania",
+    "cedula": "1111111111",
+    "correo": "estefy@gmail.com",
+    "usuario": "Estefania",
+    "contrasena": "1234",
+    "perfil": "Admin",
+    "estado": true
+  },
+  {
+    "nombre": "Jenny",
+    "cedula": "1781299154",
+    "correo": "jenny@gmail.com",
+    "usuario": "Jenny",
+    "contrasena": "9123",
+    "perfil": "Paciente",
+    "estado": false
+  },
+  {
+    "nombre": "Sasha",
+    "cedula": "1799912345",
+    "correo": "sasha@gmail.com",
+    "usuario": "Sasha",
+    "contrasena": "1234",
+    "perfil": "MedicoG",
+    "estado": false
+  }
+]
