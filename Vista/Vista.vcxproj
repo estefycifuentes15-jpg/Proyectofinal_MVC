@@ -132,6 +132,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="HorariosForm.cpp" />
     <ClCompile Include="LoginForm.cpp" />
     <ClCompile Include="mainForm.cpp" />
     <ClCompile Include="menuAdminForm.cpp" />
@@ -140,6 +141,9 @@
     <ClCompile Include="menuPacienteForm.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="HorariosForm.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
     <ClInclude Include="LoginForm.h">
       <FileType>CppForm</FileType>
     </ClInclude>
@@ -160,6 +164,9 @@
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="HorariosForm.resx">
+      <DependentUpon>HorariosForm.h</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="LoginForm.resx">
       <DependentUpon>LoginForm.h</DependentUpon>
     </EmbeddedResource>
