@@ -30,10 +30,10 @@
     <ClCompile Include="menuCirujanoForm.cpp">
       <Filter>Archivos de origen</Filter>
     </ClCompile>
-    <ClCompile Include="menuPacienteForm.cpp">
+    <ClCompile Include="ListadoPacientesForm.cpp">
       <Filter>Archivos de origen</Filter>
     </ClCompile>
-    <ClCompile Include="HorariosForm.cpp">
+    <ClCompile Include="menuPacienteForm.cpp">
       <Filter>Archivos de origen</Filter>
     </ClCompile>
   </ItemGroup>
@@ -53,10 +53,10 @@
     <ClInclude Include="menuCirujanoForm.h">
       <Filter>Archivos de encabezado</Filter>
     </ClInclude>
-    <ClInclude Include="menuPacienteForm.h">
+    <ClInclude Include="ListadoPacientesForm.h">
       <Filter>Archivos de encabezado</Filter>
     </ClInclude>
-    <ClInclude Include="HorariosForm.h">
+    <ClInclude Include="menuPacienteForm.h">
       <Filter>Archivos de encabezado</Filter>
     </ClInclude>
   </ItemGroup>

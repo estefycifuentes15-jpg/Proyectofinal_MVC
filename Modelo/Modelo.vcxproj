@@ -135,6 +135,7 @@
     <ClInclude Include="Archivo.h" />
     <ClInclude Include="Empleado.h" />
     <ClInclude Include="Modelo.h" />
+    <ClInclude Include="Paciente.h" />
     <ClInclude Include="pch.h" />
     <ClInclude Include="Persona.h" />
     <ClInclude Include="Resource.h" />
@@ -145,6 +146,7 @@
     <ClCompile Include="AssemblyInfo.cpp" />
     <ClCompile Include="Empleado.cpp" />
     <ClCompile Include="Modelo.cpp" />
+    <ClCompile Include="Paciente.cpp" />
     <ClCompile Include="pch.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>

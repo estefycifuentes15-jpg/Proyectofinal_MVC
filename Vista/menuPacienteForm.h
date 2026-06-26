@@ -34,22 +34,15 @@ namespace Vista {
 				delete components;
 			}
 		}
-
-	protected:
-
-
-
-
-
-
-
-
-	private: System::ComponentModel::BackgroundWorker^ backgroundWorker1;
 	private: System::Windows::Forms::MenuStrip^ menuStrip1;
+	protected:
 	private: System::Windows::Forms::ToolStripMenuItem^ registroToolStripMenuItem;
 	private: System::Windows::Forms::ToolStripMenuItem^ turnoToolStripMenuItem;
 	private: System::Windows::Forms::ToolStripMenuItem^ confirmaciónToolStripMenuItem;
 	private: System::Windows::Forms::ToolStripMenuItem^ salirToolStripMenuItem;
+	private: System::Windows::Forms::PictureBox^ pictureBox1;
+	private: System::Windows::Forms::Label^ label5;
+	private: System::Windows::Forms::Label^ label4;
 
 	private:
 		/// <summary>
@@ -65,13 +58,16 @@ namespace Vista {
 		void InitializeComponent(void)
 		{
 			System::ComponentModel::ComponentResourceManager^ resources = (gcnew System::ComponentModel::ComponentResourceManager(menuPacienteForm::typeid));
-			this->backgroundWorker1 = (gcnew System::ComponentModel::BackgroundWorker());
 			this->menuStrip1 = (gcnew System::Windows::Forms::MenuStrip());
 			this->registroToolStripMenuItem = (gcnew System::Windows::Forms::ToolStripMenuItem());
 			this->turnoToolStripMenuItem = (gcnew System::Windows::Forms::ToolStripMenuItem());
 			this->confirmaciónToolStripMenuItem = (gcnew System::Windows::Forms::ToolStripMenuItem());
 			this->salirToolStripMenuItem = (gcnew System::Windows::Forms::ToolStripMenuItem());
+			this->pictureBox1 = (gcnew System::Windows::Forms::PictureBox());
+			this->label5 = (gcnew System::Windows::Forms::Label());
+			this->label4 = (gcnew System::Windows::Forms::Label());
 			this->menuStrip1->SuspendLayout();
+			(cli::safe_cast<System::ComponentModel::ISupportInitialize^>(this->pictureBox1))->BeginInit();
 			this->SuspendLayout();
 			// 
 			// menuStrip1
@@ -83,8 +79,8 @@ namespace Vista {
 			});
 			this->menuStrip1->Location = System::Drawing::Point(0, 0);
 			this->menuStrip1->Name = L"menuStrip1";
-			this->menuStrip1->Size = System::Drawing::Size(576, 28);
-			this->menuStrip1->TabIndex = 3;
+			this->menuStrip1->Size = System::Drawing::Size(555, 28);
+			this->menuStrip1->TabIndex = 2;
 			this->menuStrip1->Text = L"menuStrip1";
 			// 
 			// registroToolStripMenuItem
@@ -115,24 +111,59 @@ namespace Vista {
 			this->salirToolStripMenuItem->Size = System::Drawing::Size(72, 24);
 			this->salirToolStripMenuItem->Text = L"Salir";
 			// 
+			// pictureBox1
+			// 
+			this->pictureBox1->Image = (cli::safe_cast<System::Drawing::Image^>(resources->GetObject(L"pictureBox1.Image")));
+			this->pictureBox1->Location = System::Drawing::Point(12, 50);
+			this->pictureBox1->Name = L"pictureBox1";
+			this->pictureBox1->Size = System::Drawing::Size(112, 105);
+			this->pictureBox1->SizeMode = System::Windows::Forms::PictureBoxSizeMode::Zoom;
+			this->pictureBox1->TabIndex = 4;
+			this->pictureBox1->TabStop = false;
+			// 
+			// label5
+			// 
+			this->label5->AutoSize = true;
+			this->label5->BackColor = System::Drawing::Color::Transparent;
+			this->label5->Font = (gcnew System::Drawing::Font(L"Mongolian Baiti", 10.2F, System::Drawing::FontStyle::Bold, System::Drawing::GraphicsUnit::Point,
+				static_cast<System::Byte>(0)));
+			this->label5->Location = System::Drawing::Point(12, 171);
+			this->label5->Name = L"label5";
+			this->label5->Size = System::Drawing::Size(76, 18);
+			this->label5->TabIndex = 11;
+			this->label5->Text = L"Paciente";
+			// 
+			// label4
+			// 
+			this->label4->AutoSize = true;
+			this->label4->BackColor = System::Drawing::Color::Transparent;
+			this->label4->Font = (gcnew System::Drawing::Font(L"Mongolian Baiti", 10.2F, System::Drawing::FontStyle::Bold, System::Drawing::GraphicsUnit::Point,
+				static_cast<System::Byte>(0)));
+			this->label4->Location = System::Drawing::Point(12, 189);
+			this->label4->Name = L"label4";
+			this->label4->Size = System::Drawing::Size(137, 18);
+			this->label4->TabIndex = 12;
+			this->label4->Text = L"P. Pamela Lucas";
+			// 
 			// menuPacienteForm
 			// 
 			this->AutoScaleDimensions = System::Drawing::SizeF(8, 16);
 			this->AutoScaleMode = System::Windows::Forms::AutoScaleMode::Font;
 			this->BackColor = System::Drawing::SystemColors::GradientInactiveCaption;
-			this->ClientSize = System::Drawing::Size(576, 432);
+			this->ClientSize = System::Drawing::Size(555, 411);
+			this->Controls->Add(this->label4);
+			this->Controls->Add(this->label5);
+			this->Controls->Add(this->pictureBox1);
 			this->Controls->Add(this->menuStrip1);
 			this->Name = L"menuPacienteForm";
 			this->Text = L"menuPacienteForm";
-			this->Load += gcnew System::EventHandler(this, &menuPacienteForm::menuPacienteForm_Load);
 			this->menuStrip1->ResumeLayout(false);
 			this->menuStrip1->PerformLayout();
+			(cli::safe_cast<System::ComponentModel::ISupportInitialize^>(this->pictureBox1))->EndInit();
 			this->ResumeLayout(false);
 			this->PerformLayout();
 
 		}
 #pragma endregion
-	private: System::Void menuPacienteForm_Load(System::Object^ sender, System::EventArgs^ e) {
-	}
 	};
 }
