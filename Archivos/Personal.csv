@@ -1,0 +1,15 @@
+﻿Nombre,Apellido,Edad,Hora Entrada,Hora Salida,Día,Departamento
+Juan,Perez,28,08:00,17:00,Lunes,Emergencias
+Maria,Gonzalez,34,08:00,17:00,Lunes,Pediatria
+Carlos,Rodriguez,41,07:30,16:30,Martes,Cirugia
+Ana,Lopez,25,09:00,18:00,Martes,Laboratorio
+Luis,Martinez,38,08:00,17:00,Miercoles,Radiologia
+Sofia,Hernandez,29,08:30,17:30,Miercoles,Farmacia
+Pedro,Sanchez,45,07:00,16:00,Jueves,UCI
+Daniela,Ramirez,31,09:00,18:00,Jueves,Ginecologia
+Jorge,Torres,27,08:00,17:00,Viernes,Medicina Interna
+Valentina,Castro,36,08:30,17:30,Viernes,Admisiones
+luis,miguel,66,09:00,16:00,Miercoles,Enfermera
+Jair,Ñacato,19,07:00,19:00,Domingo,Anestesista
+Patricia,Ñacato,44,09:00,14:00,Lunes,Enfermera
+Sasha,Valdi,45,11:00,19:00,Sabado,Doctor

@@ -1,4 +1,5 @@
 #pragma once
+#include "HorarioForm.h"
 
 namespace Vista {
 
@@ -87,6 +88,7 @@ namespace Vista {
 			this->confirmaciónToolStripMenuItem->Name = L"confirmaciónToolStripMenuItem";
 			this->confirmaciónToolStripMenuItem->Size = System::Drawing::Size(105, 24);
 			this->confirmaciónToolStripMenuItem->Text = L"Opciones";
+		this->confirmaciónToolStripMenuItem->Click += gcnew System::EventHandler(this, &menuAdminForm::confirmacionToolStripMenuItem_Click);
 			// 
 			// salirToolStripMenuItem
 			// 
@@ -104,6 +106,7 @@ namespace Vista {
 			this->Controls->Add(this->menuStrip1);
 			this->Name = L"menuAdminForm";
 			this->Text = L"menuAdminForm";
+			this->Load += gcnew System::EventHandler(this, &menuAdminForm::menuAdminForm_Load);
 			this->menuStrip1->ResumeLayout(false);
 			this->menuStrip1->PerformLayout();
 			this->ResumeLayout(false);
@@ -111,5 +114,11 @@ namespace Vista {
 
 		}
 #pragma endregion
+	private: System::Void confirmacionToolStripMenuItem_Click(System::Object^ sender, System::EventArgs^ e) {
+		HorarioForm^ horario = gcnew HorarioForm();
+		horario->ShowDialog();
+	}
+	private: System::Void menuAdminForm_Load(System::Object^ sender, System::EventArgs^ e) {
+	}
 	};
 }

@@ -132,6 +132,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="HorarioForm.cpp" />
     <ClCompile Include="ListadoPacientesForm.cpp" />
     <ClCompile Include="LoginForm.cpp" />
     <ClCompile Include="mainForm.cpp" />
@@ -139,8 +140,12 @@
     <ClCompile Include="menuCirujanoForm.cpp" />
     <ClCompile Include="menuMedicoGForm.cpp" />
     <ClCompile Include="menuPacienteForm.cpp" />
+    <ClCompile Include="RecetaForm.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="HorarioForm.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
     <ClInclude Include="ListadoPacientesForm.h">
       <FileType>CppForm</FileType>
     </ClInclude>
@@ -162,8 +167,14 @@
     <ClInclude Include="menuPacienteForm.h">
       <FileType>CppForm</FileType>
     </ClInclude>
+    <ClInclude Include="RecetaForm.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="HorarioForm.resx">
+      <DependentUpon>HorarioForm.h</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="ListadoPacientesForm.resx">
       <DependentUpon>ListadoPacientesForm.h</DependentUpon>
     </EmbeddedResource>
@@ -184,6 +195,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="menuPacienteForm.resx">
       <DependentUpon>menuPacienteForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RecetaForm.resx">
+      <DependentUpon>RecetaForm.h</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>

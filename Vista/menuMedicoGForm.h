@@ -1,5 +1,6 @@
 #pragma once
 #include "ListadoPacientesForm.h"
+#include "RecetaForm.h"
 
 namespace Vista {
 
@@ -86,7 +87,7 @@ namespace Vista {
 			});
 			this->menuStrip1->Location = System::Drawing::Point(0, 0);
 			this->menuStrip1->Name = L"menuStrip1";
-			this->menuStrip1->Size = System::Drawing::Size(609, 28);
+			this->menuStrip1->Size = System::Drawing::Size(609, 30);
 			this->menuStrip1->TabIndex = 3;
 			this->menuStrip1->Text = L"menuStrip1";
 			// 
@@ -94,7 +95,7 @@ namespace Vista {
 			// 
 			this->citasToolStripMenuItem->Image = (cli::safe_cast<System::Drawing::Image^>(resources->GetObject(L"citasToolStripMenuItem.Image")));
 			this->citasToolStripMenuItem->Name = L"citasToolStripMenuItem";
-			this->citasToolStripMenuItem->Size = System::Drawing::Size(75, 24);
+			this->citasToolStripMenuItem->Size = System::Drawing::Size(75, 26);
 			this->citasToolStripMenuItem->Text = L"Citas";
 			this->citasToolStripMenuItem->Click += gcnew System::EventHandler(this, &menuMedicoGForm::citasToolStripMenuItem_Click);
 			// 
@@ -109,8 +110,9 @@ namespace Vista {
 			// 
 			this->diagnosticoToolStripMenuItem->Image = (cli::safe_cast<System::Drawing::Image^>(resources->GetObject(L"diagnosticoToolStripMenuItem.Image")));
 			this->diagnosticoToolStripMenuItem->Name = L"diagnosticoToolStripMenuItem";
-			this->diagnosticoToolStripMenuItem->Size = System::Drawing::Size(127, 24);
-			this->diagnosticoToolStripMenuItem->Text = L"Diagnostico ";
+			this->diagnosticoToolStripMenuItem->Size = System::Drawing::Size(92, 26);
+			this->diagnosticoToolStripMenuItem->Text = L"Receta ";
+			this->diagnosticoToolStripMenuItem->Click += gcnew System::EventHandler(this, &menuMedicoGForm::diagnosticoToolStripMenuItem_Click);
 			// 
 			// salirToolStripMenuItem
 			// 
@@ -192,5 +194,9 @@ namespace Vista {
 		ListadoPacientesForm^ listadoPacientes = gcnew ListadoPacientesForm();
 		listadoPacientes->ShowDialog();
 	}
+private: System::Void diagnosticoToolStripMenuItem_Click(System::Object^ sender, System::EventArgs^ e) {
+		RecetaForm^ receta = gcnew RecetaForm();
+		receta->ShowDialog();
+}
 };
 }
